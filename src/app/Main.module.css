@@ -1,0 +1,16 @@
+.main {
+    flex: 1;
+    background-color: var(--color-page-background);
+}
+
+.box {
+    padding: 0 24px;
+    /*background-color: var(--color-page-background);*/
+    /*min-height: 83vh;*/
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}

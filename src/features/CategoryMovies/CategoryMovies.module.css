@@ -1,0 +1,47 @@
+.page{
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-block: 24px
+}
+
+.content{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.categorySwitchContainer {
+    margin: 20px auto 0;
+}
+
+.categoryButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.button{
+    padding: 5px 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--color-control-background);
+    border-radius: 999px;
+    font-weight: 600;
+    cursor: pointer;
+    border: 1px solid transparent;
+    text-decoration: none;
+    color: var(--color-control-text);
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    transition: transform 0.2s ease;
+    background-color: var(--color-indigo-500);
+}
+
+.activeButton {
+    background-color: var(--color-indigo-500);
+}

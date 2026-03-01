@@ -1,0 +1,93 @@
+
+.article{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.posterFrame {
+    position: relative;
+    padding-top: 150%;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: var(--color-gray-200);
+}
+
+.posterLink {
+    position: absolute;
+    inset: 0;
+    display: block;
+    color: inherit;
+    border-radius: inherit;
+}
+
+.posterImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .2s ease;
+}
+
+.ratingBadge {
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    color: var(--color-gray-900);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    font-size: 14px;
+    font-weight: 600;
+}
+.buttonLike {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid transparent;
+    background-color: #0f172a99;
+    color: #ffffffd9;
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* hover на карточке */
+.posterFrame:hover .buttonLike {
+    opacity: 0.7;
+    transform: translateY(0);
+}
+
+/* hover на кнопке */
+.posterFrame:hover .buttonLike:hover {
+    opacity: 1;
+}
+
+/* состояние “лайкнута” — всегда видна и золотое сердечко */
+.liked {
+    opacity: 1 !important;
+    color: gold !important;
+    background-color: #0f172a;
+}
+
+
+
+.title{
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--color-gray-900);
+}

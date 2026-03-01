@@ -1,0 +1,6 @@
+export {Card} from './Card/Card.tsx'
+export {FilterMoviesGrid} from './FilterMoviesGrid/FilterMoviesGrid.tsx'
+export {Footer} from './Footer/Footer.tsx'
+export {Header} from './Header/Header.tsx'
+export {Pagination} from './Pagination/Pagination.tsx'
+export {SearchForm} from './SearchForm/SearchForm.tsx'
